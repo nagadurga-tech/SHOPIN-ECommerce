@@ -1,0 +1,51 @@
+.popular {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.popular h1 {
+  color: #171717;
+  font-size: 42px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.popular hr {
+  width: 180px;
+  height: 5px;
+  border-radius: 5px;
+  background: #252525;
+  margin-bottom: 40px;
+}
+
+/* ===== Cards Container ===== */
+.popular-items {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cards in a row */
+  gap: 30px;
+  width: 100%;
+  max-width: 1300px;
+}
+
+/* ===== Small Phones ===== */
+@media (max-width: 480px) {
+  .popular-items {
+    grid-template-columns: 1fr; 
+    justify-items: center;  /* keep centered */
+    gap: 20px;
+  }
+  .popular h1{
+    font-size:25px;
+  }
+
+  /* Force each card to take more width */
+  .popular-items .item {
+    width: 95% !important;     /* card fills almost full screen */
+    max-width: 420px !important; /* but not too wide */
+  }
+}

@@ -1,0 +1,116 @@
+.offers {
+  width: 80%;
+  height: 60vh;
+  display: flex;
+  margin: auto;
+  padding: 0px 40px;
+  margin-bottom: 150px;
+  background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+  border-radius: 20px;
+}
+
+/* LEFT SIDE */
+.offers-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.offers-left h1 {
+  color: #171717;
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.offers-left p {
+  color: #333;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.offers-left button {
+  width: 200px;
+  height: 55px;
+  border-radius: 30px;
+  border: none;
+  background: #ff4b8b;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-left:150px
+}
+
+.offers-left button:hover {
+  background: #e63b78;
+  transform: scale(1.05);
+}
+
+/* RIGHT SIDE */
+.offers-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-top: 20px;
+}
+
+.offers-right img {
+  max-width: 90%;
+  height: 400px;
+}
+/* Mobile Phones */
+@media (max-width: 576px) {
+  .offers {
+    width: 95%;
+    padding: 15px 10px;   /* ✅ reduce padding to remove empty gaps */
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: auto;         
+    gap: 15px;            /* ✅ balanced spacing */
+    margin: 20px auto;    /* ✅ small top/bottom margin only */
+  }
+
+  .offers-left {
+    align-items: center;
+    margin: 0;            /* ✅ remove extra spacing */
+  }
+
+  .offers-left h1 {
+    font-size: 26px;
+    line-height: 1.3;
+    margin: 0;            /* ✅ no extra top/bottom space */
+  }
+
+  .offers-left p {
+    font-size: 14px;
+    margin: 5px 0 0;      /* ✅ smaller gap below heading */
+    color: #444;
+  }
+
+  .offers-left button {
+    width: 170px;
+    height: 50px;
+    font-size: 15px;
+    margin-top: 15px;
+    margin-left: 0;       /* ✅ center button */
+  }
+
+  .offers-right {
+    justify-content: center;
+    margin: 0;            /* ✅ no extra bottom margin */
+  }
+
+  .offers-right img {
+    width: 85%;
+    max-height: 250px;    
+    object-fit: contain;
+    margin: 0;            /* ✅ remove empty space above/below */
+  }
+}

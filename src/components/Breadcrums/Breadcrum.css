@@ -1,0 +1,61 @@
+.breadcrum {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #5e5e5e;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 40px 120px;
+  text-transform: capitalize;
+}
+
+.breadcrum span {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.breadcrum span:hover {
+  color: #ff4141;
+}
+
+/* Arrow icon */
+.breadcrum img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+  opacity: 0.6;
+}
+
+/* ===== Tablet View ===== */
+@media screen and (max-width: 1024px) {
+  .breadcrum {
+    font-size: 15px;
+    margin: 30px 60px;
+  }
+}
+
+/* ===== Mobile View ===== */
+@media screen and (max-width: 768px) {
+  .breadcrum {
+    font-size: 14px;
+    margin: 20px 30px;
+    gap: 6px;
+  }
+  .breadcrum img {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+/* ===== Small Phones ===== */
+@media screen and (max-width: 480px) {
+  .breadcrum {
+    font-size: 13px;
+    margin: 15px 15px;
+    gap: 5px;
+  }
+  .breadcrum img {
+    width: 10px;
+    height: 10px;
+  }
+}

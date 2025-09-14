@@ -1,0 +1,125 @@
+.newsletter {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 40vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  padding: 40px 20px;
+  margin-bottom: 100px;
+  background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+  gap: 20px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.newsletter h1 {
+  color: #454545;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.newsletter p {
+  color: #555;
+  font-size: 18px;
+}
+
+.newsletter-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  width: 100%;
+  max-width: 600px;
+  height: 60px;
+  border-radius: 10px;
+  border: 1px solid #e3e3e3;
+  overflow: hidden;
+}
+
+.newsletter input {
+  flex: 1;
+  padding: 0 20px;
+  border: none;
+  outline: none;
+  font-family: Poppins, sans-serif;
+  font-size: 16px;
+  color: #333;
+}
+
+.newsletter button {
+  padding: 0 30px;
+  height: 100%;
+  background: #000;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.newsletter button:hover {
+  background: #333;
+}
+
+/* 🔹 Mobile */
+@media (max-width: 768px) {
+  .newsletter {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 10px;   /* ⬅ reduce top/bottom padding */
+    gap: 16px;
+    text-align: center;
+    margin-bottom: 40px;  /* ⬅ smaller gap below */
+  }
+
+  .newsletter h1 {
+    font-size: 22px;
+    line-height: 1.3;
+    margin: 0;           /* ⬅ remove extra spacing */
+  }
+
+  .newsletter p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 5px 0 0;     /* ⬅ tighter spacing */
+    color: #555;
+  }
+
+  .newsletter-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;           /* ⬅ balanced spacing */
+    width: 100%;
+    background: transparent;
+  }
+
+  .newsletter input {
+    width: 100%;
+    max-width: 330px;
+    height: 50px;        /* ⬅ smaller for mobile */
+    font-size: 15px;
+    padding: 0 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: #fff;
+    box-sizing: border-box;
+  }
+
+  .newsletter button {
+    width: 100%;
+    max-width: 330px;    /* ⬅ same width as input */
+    height: 48px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 10px;
+    background: #000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,94 @@
+.new-collections {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin: 60px auto 100px auto;
+  padding: 0 20px;
+  max-width: 1400px;
+}
+
+.new-collections h1 {
+  color: #171717;
+  font-size: 42px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.new-collections hr {
+  width: 180px;
+  height: 5px;
+  border-radius: 10px;
+  background: #252525;
+  border: none;
+}
+
+.collections {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+  width: 100%;
+  justify-items: center;
+}
+
+/* 🔹 Mobile */
+@media (max-width: 768px) {
+  .collections {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    width: 100%;              
+    max-width: none;         
+  }
+
+  .new-collections h1 {
+    font-size: 28px;
+    margin-top:50;
+  }
+
+  .new-collections hr {
+    width: 120px;
+    height: 4px;
+  }
+}
+
+/* 🔹 Mobile */
+@media (max-width: 768px) {
+  .collections {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 100%;         /* use full width */
+    max-width: 100% !important;  /* override restriction */
+    justify-items: center;
+  }
+  .new-collections h1 {
+    font-size: 28px;
+    margin-top:0;
+  }
+
+
+  .collections .item {
+    width: 90%;          /* ✅ make each card wider */
+    max-width: 260px;    /* prevent it from being too large */
+  }
+}
+
+/* 🔹 Small Mobile */
+@media (max-width: 480px) {
+  .collections {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    width: 100%;
+    max-width: 100% !important;
+    justify-items: center;
+  }
+  .new-collections h1 {
+    font-size: 28px;
+    margin-top:0;
+  }
+
+  .collections .item {
+    width: 95%;          /* ✅ wider card */
+    max-width: 320px;    /* fits small screen perfectly */
+  }
+}

@@ -1,0 +1,247 @@
+.productdisplay {
+  display: flex;
+  gap: 40px;
+  margin: 50px auto;
+  padding: 20px;
+  max-width: 1200px;
+}
+
+/* LEFT SIDE */
+.productdisplay-left {
+  display: flex;
+  gap: 20px;
+}
+
+.productdisplay-img-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.productdisplay-img-list img {
+  width: 80px;
+  height: 100px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  transition: transform 0.2s ease;
+}
+
+.productdisplay-img-list img:hover {
+  transform: scale(1.05);
+}
+
+.productdisplay-main-img {
+  width: 100%;
+  max-width: 500px;   
+  max-height: 600px;  
+  height: auto;
+  object-fit: cover;  
+  border-radius: 10px;
+  margin: auto;
+  display: block;
+}
+
+/* RIGHT SIDE */
+.productdisplay-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.productdisplay-right h1 {
+  color: #3d3d3d;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.productdisplay-right-star {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  color: #1c1c1c;
+}
+
+.productdisplay-right-price {
+  display: flex;
+  gap: 25px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.productdisplay-right-price-old {
+  color: #888;
+  text-decoration: line-through;
+}
+
+.productdisplay-right-price-new {
+  color: #ff4141;
+}
+
+.productdisplay-right-description {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.productdisplay-right-size h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.productdisplay-right-sizes {
+  display: flex;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.productdisplay-right-sizes div {
+  padding: 12px 18px;
+  background: #f8f8f8;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.productdisplay-right-sizes div:hover {
+  background: #ff4141;
+  color: #fff;
+  border-color: #ff4141;
+}
+
+.productdisplay-right button {
+  padding: 16px 30px;
+  width: 220px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background: #ff4141;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.productdisplay-right button:hover {
+  background: #e63b3b;
+  transform: scale(1.05);
+}
+
+.productdisplay-right-category {
+  font-size: 14px;
+  color: #444;
+}
+
+.productdisplay-right-category span {
+  font-weight: 600;
+  color: #000;
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .productdisplay {
+    flex-direction: column;
+    align-items: center;
+    margin: 30px auto;
+  }
+
+  .productdisplay-main-img {
+    width: 100%;
+    max-width: 420px;
+    max-height: 520px;
+    height: auto;
+  }
+
+  .productdisplay-right {
+    align-items: center;
+    text-align: center;
+  }
+
+  .productdisplay-right h1 {
+    font-size: 28px;
+  }
+
+  .productdisplay-right button {
+    align-self: center;
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 576px) {
+  .productdisplay {
+    padding: 15px;
+    gap: 25px;
+  }
+
+  .productdisplay-left {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .productdisplay-img-list {
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .productdisplay-img-list img {
+    width: 55px;
+    height: 70px;
+  }
+
+  .productdisplay-main-img {
+    width: 95%;
+    max-width: 350px;
+    max-height: 420px;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .productdisplay-right {
+    text-align: center;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .productdisplay-right h1 {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .productdisplay-right-price {
+    font-size: 18px;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .productdisplay-right-description {
+    font-size: 14px;
+    line-height: 1.5;
+    max-width: 90%;
+  }
+
+  .productdisplay-right-sizes {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .productdisplay-right-sizes div {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .productdisplay-right button {
+    width: 170px;
+    font-size: 14px;
+    padding: 14px 24px;
+    border-radius: 25px;
+  }
+}
